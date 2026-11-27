@@ -1,8 +1,8 @@
 ---
 title: "Geography of Heat"
 editor: source
-date: "November 26, 2026"
-auhtor: "Prof Luna"
+date: "`r Sys.Date()`"
+author: "Prof Luna"
 execute: 
   message: false
   warning: false
@@ -13,6 +13,9 @@ format:
     toc: true
     toc-depth: 3
     toc-location: left
+project:
+  type: website
+  output-dir: docs
 ---
 
 ```{r}
@@ -63,7 +66,7 @@ library(kableExtra) # to make nice html tables
 library(tigris) # to acquire census geography files
 
 # read in downloaded MassEnviroScreen dataset to sf format
-MES <- st_read("../GeographyHeat/MassEnviroScreen.shp", quiet = TRUE) |> 
+MES <- st_read("MassEnviroScreen.shp", quiet = TRUE) |> 
   st_make_valid() # as a rule, fix errors from geospatial data captured in the wild
 ```
 
