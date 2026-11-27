@@ -749,7 +749,7 @@ MES_muni |>
   geom_histogram() +
   scale_x_continuous(labels = scales::comma) +
   labs(title = "Massachusetts Municipalities by Logged Population Density",
-       x = "Log10 of Population",
+       x = "Log10 of Population per Square Kilometer",
        y = "Number of Municipalities") +
   theme_minimal()
 ```
